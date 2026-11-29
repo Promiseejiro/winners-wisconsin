@@ -3,45 +3,45 @@
     "slides": [
       {
         "id": 1,
-        "tagline": "Wisconsin",
-        "title": "Building Lives",
+        "tagline": "",
+        "title": "",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604538/winners-chapel/qna86pco2smvz53bliit.jpg",
-        "subtitle": "Through Faith",
-        "description": "Join us as we grow together in Christ through worship, prayer, and community.",
-        "buttonText": "Attend Service",
+        "subtitle": "",
+        "description": "",
+        "buttonText": "",
         "buttonHref": "/plan-your-visit",
         "videoUrl": ""
       },
       {
         "id": 2,
-        "badge": "Monthly Prophetic Focus",
-        "title": "I AM REDEEMED A WONDER TO MY WORLD",
+        "badge": "",
+        "title": "",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604573/winners-chapel/dg4vncieaxo0hen7ox1s.jpg",
-        "subtitle": "I AM REDEEMED A WONDER TO MY WORLD",
-        "verse": "Isaiah 8:18",
-        "description": "NOVEMBER 2026 PROPHETIC THEME",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
         "buttonText": "Attend Service",
         "buttonHref": "/plan-your-visit",
         "videoUrl": ""
       },
       {
         "id": 1794556936462,
-        "tagline": "Shiloh 2026",
-        "badge": "Shiloh 2026",
-        "title": "Shiloh 2026",
-        "subtitle": "FAR ABOVE",
-        "description": "Shiloh 2026! Far Above",
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "subtitle": "",
+        "description": "",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794557155/winners-chapel/mbwwm18r28ra1q43cjij.jpg",
-        "verse": "Eph. 2:6-8",
+        "verse": "",
         "buttonText": "",
         "buttonHref": "",
         "videoUrl": ""
       },
       {
         "id": 1794953368812,
-        "tagline": "Shiloh 2026",
+        "tagline": "",
         "badge": "",
-        "title": "Shiloh 2026 Video Announcement",
+        "title": "",
         "image": "",
         "videoUrl": "https://youtu.be/r8poIDEHd4M",
         "subtitle": "",
@@ -52,9 +52,9 @@
       },
       {
         "id": 1794953371724,
-        "tagline": "Shiloh 2026 Milwaukee Broadcast Schedule",
+        "tagline": "",
         "badge": "",
-        "title": "Shiloh 2026 Milwaukee Broadcast Schedule",
+        "title": "",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794953548/winners-chapel/rt048kn7rpgnygmlawjv.jpg",
         "videoUrl": "",
         "subtitle": "",
@@ -62,19 +62,6 @@
         "description": "",
         "buttonText": "",
         "buttonHref": ""
-      },
-      {
-        "id": 1794610895632,
-        "tagline": "Thanksgiving and Movie Night",
-        "badge": "Thanksgiving and Movie Night",
-        "title": "Thanksgiving and Movie Night",
-        "subtitle": "",
-        "description": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794611048/winners-chapel/bguglj1frcy9dt79hr2w.png",
-        "verse": "",
-        "buttonText": "Register here",
-        "buttonHref": "https://forms.gle/i6eWUieoin2H4hE5A",
-        "videoUrl": ""
       }
     ],
     "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794549748/winners-chapel/aoyejdtvx0je0yaitqsk.jpg"
@@ -122,7 +109,7 @@
         "time": "6:00 PM"
       }
     ],
-    "weekOfEmphasisLabel": "Week of Emphasis:",
+    "weekOfEmphasisLabel": "Week of Spiritual Emphasis:",
     "weekOfEmphasis": "1st Wednesday, Thursday & Friday of each month – 6:00pm",
     "buttonText": "More About Us",
     "buttonHref": "/about-us"
@@ -146,7 +133,7 @@
         "title": "Make Room for Worship, Prayer and the Word",
         "description": "There is a place for you at Winners Chapel International Milwaukee. Join our church family for worship, biblical teaching, prayer and meaningful fellowship throughout the week.",
         "details": [
-          "Sunday First Service – 9:00 AM",
+          "Sunday Service – 9:00 AM",
           "Wednesday Midweek Communion Service – 6:00 PM",
           "Come early, invite someone and worship with us."
         ],
