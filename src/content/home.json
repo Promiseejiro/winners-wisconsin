@@ -80,14 +80,27 @@
       },
       {
         "id": 1,
-        "tagline": "",
-        "title": "",
+        "tagline": "Worship with us",
+        "title": "Live Service",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604538/winners-chapel/qna86pco2smvz53bliit.jpg",
+        "subtitle": "Worship With Us Online",
+        "description": "Can't make it to church today, or in transit and would like to follow the service? Join us live online and worship with us from wherever you are.",
+        "buttonText": "Watch Live",
+        "buttonHref": "/live",
+        "videoUrl": ""
+      },
+      {
+        "id": 1795954602558,
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "image": "",
+        "videoUrl": "",
         "subtitle": "",
+        "verse": "",
         "description": "",
         "buttonText": "",
-        "buttonHref": "",
-        "videoUrl": ""
+        "buttonHref": ""
       }
     ],
     "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794549748/winners-chapel/aoyejdtvx0je0yaitqsk.jpg"
