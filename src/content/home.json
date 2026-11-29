@@ -2,27 +2,17 @@
   "hero": {
     "slides": [
       {
-        "id": 1,
+        "id": 1795953081506,
         "tagline": "",
-        "title": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604538/winners-chapel/qna86pco2smvz53bliit.jpg",
-        "subtitle": "",
-        "description": "",
-        "buttonText": "",
-        "buttonHref": "",
-        "videoUrl": ""
-      },
-      {
-        "id": 2,
         "badge": "",
         "title": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604573/winners-chapel/dg4vncieaxo0hen7ox1s.jpg",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795953124/winners-chapel/px3bonprktudyeh7ywin.jpg",
+        "videoUrl": "",
         "subtitle": "",
         "verse": "",
         "description": "",
-        "buttonText": "Attend Service",
-        "buttonHref": "/plan-your-visit",
-        "videoUrl": ""
+        "buttonText": "Watch Live",
+        "buttonHref": "/live"
       },
       {
         "id": 1794556936462,
@@ -38,19 +28,6 @@
         "videoUrl": ""
       },
       {
-        "id": 1794953368812,
-        "tagline": "",
-        "badge": "",
-        "title": "",
-        "image": "",
-        "videoUrl": "https://youtu.be/r8poIDEHd4M",
-        "subtitle": "",
-        "verse": "",
-        "description": "",
-        "buttonText": "",
-        "buttonHref": ""
-      },
-      {
         "id": 1794953371724,
         "tagline": "",
         "badge": "",
@@ -64,17 +41,40 @@
         "buttonHref": ""
       },
       {
-        "id": 1795953081506,
+        "id": 1794953368812,
         "tagline": "",
         "badge": "",
-        "title": "4th Pre-Shiloh Encounter Service",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795953124/winners-chapel/px3bonprktudyeh7ywin.jpg",
-        "videoUrl": "",
+        "title": "",
+        "image": "",
+        "videoUrl": "https://youtu.be/r8poIDEHd4M",
         "subtitle": "",
         "verse": "",
         "description": "",
-        "buttonText": "Watch Live",
-        "buttonHref": "/live-page"
+        "buttonText": "",
+        "buttonHref": ""
+      },
+      {
+        "id": 2,
+        "badge": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604573/winners-chapel/dg4vncieaxo0hen7ox1s.jpg",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "Attend Service",
+        "buttonHref": "/plan-your-visit",
+        "videoUrl": ""
+      },
+      {
+        "id": 1,
+        "tagline": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604538/winners-chapel/qna86pco2smvz53bliit.jpg",
+        "subtitle": "",
+        "description": "",
+        "buttonText": "",
+        "buttonHref": "",
+        "videoUrl": ""
       }
     ],
     "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794549748/winners-chapel/aoyejdtvx0je0yaitqsk.jpg"
