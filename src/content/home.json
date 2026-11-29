@@ -9,7 +9,7 @@
         "subtitle": "",
         "description": "",
         "buttonText": "",
-        "buttonHref": "/plan-your-visit",
+        "buttonHref": "",
         "videoUrl": ""
       },
       {
@@ -62,6 +62,19 @@
         "description": "",
         "buttonText": "",
         "buttonHref": ""
+      },
+      {
+        "id": 1795953081506,
+        "tagline": "",
+        "badge": "",
+        "title": "4th Pre-Shiloh Encounter Service",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795953124/winners-chapel/px3bonprktudyeh7ywin.jpg",
+        "videoUrl": "",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "Watch Live",
+        "buttonHref": "/live-page"
       }
     ],
     "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794549748/winners-chapel/aoyejdtvx0je0yaitqsk.jpg"
@@ -86,8 +99,8 @@
         "title": "Wednesday service",
         "description": "Join us every Sunday for a time of heartfelt worship, practical teaching from God's Word, prayer, and fellowship. Come expectant and experience the joy of growing in faith together.",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794509893/winners-chapel/gwz04vuotc8ibugedptz.jpg",
-        "link": "",
-        "buttonText": "Plan visit"
+        "link": "/plan-your-visit",
+        "buttonText": "Plan Your Visit"
       }
     ]
   },
