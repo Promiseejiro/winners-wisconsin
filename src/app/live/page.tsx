@@ -5,6 +5,7 @@ import { useCmsPageData } from "@/hooks/useCmsPageData";
 
 export default function LivePage() {
   const content = useCmsPageData("live", fallback);
+  console.log(content.streamUrl);
   return (
     <div className="min-h-[75vh] bg-[#111] text-white">
       <section className="container py-24">
