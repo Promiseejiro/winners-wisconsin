@@ -80,6 +80,8 @@ interface LiveAnnouncement {
   images?: string[];
   youtubeUrl?: string;
   videoUrl?: string;
+  href?: string;
+  linkText?: string;
   published?: boolean;
 }
 
@@ -320,7 +322,13 @@ export default function AnnouncementPage() {
                   ? liveResult.items
                   : Array.isArray(liveResult?.data?.items)
                     ? liveResult.data.items
-                    : [];
+                    : Array.isArray(liveResult?.data?.data)
+                      ? liveResult.data.data
+                      : Array.isArray(liveResult?.data?.announcements)
+                        ? liveResult.data.announcements
+                        : Array.isArray(liveResult?.announcements)
+                          ? liveResult.announcements
+                          : [];
 
             const publishedRecords = records.filter(
               (item: LiveAnnouncement) =>
@@ -443,6 +451,9 @@ export default function AnnouncementPage() {
           image: getAnnouncementImage(item) || "",
           youtubeUrl: item.youtubeUrl || item.videoUrl || "",
           time: item.time,
+          href: item.href?.trim() || "",
+          linkText: item.linkText?.trim() || "Learn More",
+          published: item.published,
         }))
       : announcements;
 

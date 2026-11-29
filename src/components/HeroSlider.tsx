@@ -137,14 +137,14 @@ function YouTubeSlide({
 
   const origin = typeof window !== "undefined" ? window.location.origin : "";
 
-  const src = `https://www.youtube.com/embed/${videoId}?enablejsapi=1&origin=${encodeURIComponent(origin)}&playsinline=1&rel=0`;
+  const src = `https://www.youtube.com/embed/${videoId}?autoplay=0&controls=1&enablejsapi=1&origin=${encodeURIComponent(origin)}&playsinline=1&rel=0&modestbranding=1`;
 
   return (
     <iframe
       ref={frameRef}
       src={src}
       title={title || "Church video"}
-      className="h-full w-full"
+      className="relative z-0 h-full w-full"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       allowFullScreen
       onLoad={() => {
@@ -296,7 +296,74 @@ const HeroSlider = () => {
                 )}
               </div>
 
-              <div className="pointer-events-none absolute inset-0 z-[1] bg-black/20" />
+              <div className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-r from-black/75 via-black/45 to-black/10" />
+
+              {(slide.tagline ||
+                slide.badge ||
+                slide.title ||
+                slide.subtitle ||
+                slide.verse ||
+                slide.description ||
+                (slide.buttonText && slide.buttonHref)) && (
+                <div className="pointer-events-none absolute inset-0 z-[2] flex items-center px-12 py-16 sm:px-16 lg:px-24">
+                  <div className="pointer-events-none w-full max-w-3xl space-y-4 text-left text-white sm:space-y-5">
+                    {slide.badge && (
+                      <span className="inline-flex rounded-full border border-white/40 bg-white/15 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-white backdrop-blur-sm sm:text-sm">
+                        {slide.badge}
+                      </span>
+                    )}
+
+                    {slide.tagline && (
+                      <p className="text-sm font-semibold uppercase tracking-[0.2em] text-white/90 sm:text-base">
+                        {slide.tagline}
+                      </p>
+                    )}
+
+                    {slide.title && (
+                      <h1 className="max-w-3xl text-3xl font-extrabold leading-tight drop-shadow-lg sm:text-4xl md:text-5xl lg:text-6xl">
+                        {slide.title}
+                      </h1>
+                    )}
+
+                    {slide.subtitle && (
+                      <h2 className="max-w-2xl text-lg font-semibold leading-snug text-white/95 drop-shadow sm:text-xl md:text-2xl">
+                        {slide.subtitle}
+                      </h2>
+                    )}
+
+                    {slide.description && (
+                      <p className="max-w-2xl text-sm leading-7 text-white/90 drop-shadow sm:text-base sm:leading-8 md:text-lg">
+                        {slide.description}
+                      </p>
+                    )}
+
+                    {slide.verse && (
+                      <p className="max-w-2xl border-l-2 border-white/80 pl-4 text-sm italic leading-6 text-white/90 sm:text-base">
+                        {slide.verse}
+                      </p>
+                    )}
+
+                    {slide.buttonText && slide.buttonHref && (
+                      <a
+                        href={slide.buttonHref}
+                        target={
+                          /^https?:\/\//i.test(slide.buttonHref)
+                            ? "_blank"
+                            : undefined
+                        }
+                        rel={
+                          /^https?:\/\//i.test(slide.buttonHref)
+                            ? "noopener noreferrer"
+                            : undefined
+                        }
+                        className="pointer-events-auto inline-flex items-center justify-center rounded-full bg-[#ef2b34] px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#d9232c] sm:px-9 sm:py-4 sm:text-base"
+                      >
+                        {slide.buttonText}
+                      </a>
+                    )}
+                  </div>
+                </div>
+              )}
             </SwiperSlide>
           );
         })}
