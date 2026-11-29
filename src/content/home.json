@@ -2,6 +2,19 @@
   "hero": {
     "slides": [
       {
+        "id": 1795954602558,
+        "tagline": "Worship with us",
+        "badge": "",
+        "title": "Live Service",
+        "image": "",
+        "videoUrl": "",
+        "subtitle": "Worship With Us Online",
+        "verse": "",
+        "description": "Can't make it to church today, or in transit and would like to follow the service? Join us live online and worship with us from wherever you are.",
+        "buttonText": "Watch Live",
+        "buttonHref": "/live"
+      },
+      {
         "id": 1795953081506,
         "tagline": "",
         "badge": "",
@@ -88,19 +101,6 @@
         "buttonText": "",
         "buttonHref": "",
         "videoUrl": ""
-      },
-      {
-        "id": 1795954602558,
-        "tagline": "Worship with us",
-        "badge": "",
-        "title": "Live Service",
-        "image": "",
-        "videoUrl": "",
-        "subtitle": "Worship With Us Online",
-        "verse": "",
-        "description": "Can't make it to church today, or in transit and would like to follow the service? Join us live online and worship with us from wherever you are.",
-        "buttonText": "Watch Live",
-        "buttonHref": "/live"
       }
     ],
     "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794549748/winners-chapel/aoyejdtvx0je0yaitqsk.jpg"
