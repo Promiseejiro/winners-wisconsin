@@ -74,33 +74,33 @@
         "subtitle": "",
         "verse": "",
         "description": "",
-        "buttonText": "Attend Service",
+        "buttonText": "Plan Your Visit",
         "buttonHref": "/plan-your-visit",
         "videoUrl": ""
       },
       {
         "id": 1,
-        "tagline": "Worship with us",
-        "title": "Live Service",
+        "tagline": "",
+        "title": "",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604538/winners-chapel/qna86pco2smvz53bliit.jpg",
-        "subtitle": "Worship With Us Online",
-        "description": "Can't make it to church today, or in transit and would like to follow the service? Join us live online and worship with us from wherever you are.",
-        "buttonText": "Watch Live",
-        "buttonHref": "/live",
+        "subtitle": "",
+        "description": "",
+        "buttonText": "",
+        "buttonHref": "",
         "videoUrl": ""
       },
       {
         "id": 1795954602558,
-        "tagline": "",
+        "tagline": "Worship with us",
         "badge": "",
-        "title": "",
+        "title": "Live Service",
         "image": "",
         "videoUrl": "",
-        "subtitle": "",
+        "subtitle": "Worship With Us Online",
         "verse": "",
-        "description": "",
-        "buttonText": "",
-        "buttonHref": ""
+        "description": "Can't make it to church today, or in transit and would like to follow the service? Join us live online and worship with us from wherever you are.",
+        "buttonText": "Watch Live",
+        "buttonHref": "/live"
       }
     ],
     "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794549748/winners-chapel/aoyejdtvx0je0yaitqsk.jpg"
