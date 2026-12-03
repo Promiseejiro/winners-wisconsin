@@ -2,48 +2,38 @@
   "hero": {
     "slides": [
       {
-        "id": 1,
-        "tagline": "Wisconsin",
-        "title": "Building Lives",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604538/winners-chapel/qna86pco2smvz53bliit.jpg",
-        "subtitle": "Through Faith",
-        "description": "Join us as we grow together in Christ through worship, prayer, and community.",
-        "buttonText": "Attend Service",
-        "buttonHref": "/plan-your-visit",
-        "videoUrl": ""
-      },
-      {
-        "id": 2,
-        "badge": "Monthly Prophetic Focus",
-        "title": "I AM REDEEMED A WONDER TO MY WORLD",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604573/winners-chapel/dg4vncieaxo0hen7ox1s.jpg",
-        "subtitle": "I AM REDEEMED A WONDER TO MY WORLD",
-        "verse": "Isaiah 8:18",
-        "description": "NOVEMBER 2026 PROPHETIC THEME",
-        "buttonText": "Attend Service",
-        "buttonHref": "/plan-your-visit",
-        "videoUrl": ""
-      },
-      {
-        "id": 1794556936462,
-        "tagline": "Shiloh 2026",
-        "badge": "Shiloh 2026",
-        "title": "Shiloh 2026",
-        "subtitle": "FAR ABOVE",
-        "description": "Shiloh 2026! Far Above",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794557155/winners-chapel/mbwwm18r28ra1q43cjij.jpg",
-        "verse": "Eph. 2:6-8",
-        "buttonText": "",
-        "buttonHref": "",
-        "videoUrl": ""
-      },
-      {
-        "id": 1794953368812,
-        "tagline": "Shiloh 2026",
+        "id": 1795954602558,
+        "tagline": "Worship with us",
         "badge": "",
-        "title": "Shiloh 2026 Video Announcement",
-        "image": "",
-        "videoUrl": "https://youtu.be/r8poIDEHd4M",
+        "title": "Live Service",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795956490/winners-chapel/eubcoo6cmtlvck7bbjuj.png",
+        "videoUrl": "",
+        "subtitle": "Worship With Us Online",
+        "verse": "",
+        "description": "Can't make it to church today, or in transit and would like to follow the service? Join us live online and worship with us from wherever you are.",
+        "buttonText": "Watch Live",
+        "buttonHref": "/live"
+      },
+      {
+        "id": 1795953081506,
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795953124/winners-chapel/px3bonprktudyeh7ywin.jpg",
+        "videoUrl": "",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "Watch Live",
+        "buttonHref": "/live"
+      },
+      {
+        "id": 1795954348862,
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795954370/winners-chapel/eemy77o2hld71etp4bxz.jpg",
+        "videoUrl": "",
         "subtitle": "",
         "verse": "",
         "description": "",
@@ -52,9 +42,9 @@
       },
       {
         "id": 1794953371724,
-        "tagline": "Shiloh 2026 Milwaukee Broadcast Schedule",
+        "tagline": "",
         "badge": "",
-        "title": "Shiloh 2026 Milwaukee Broadcast Schedule",
+        "title": "",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794953548/winners-chapel/rt048kn7rpgnygmlawjv.jpg",
         "videoUrl": "",
         "subtitle": "",
@@ -64,20 +54,56 @@
         "buttonHref": ""
       },
       {
-        "id": 1794610895632,
-        "tagline": "Thanksgiving and Movie Night",
-        "badge": "Thanksgiving and Movie Night",
-        "title": "Thanksgiving and Movie Night",
+        "id": 1794556936462,
+        "tagline": "",
+        "badge": "",
+        "title": "",
         "subtitle": "",
         "description": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794611048/winners-chapel/bguglj1frcy9dt79hr2w.png",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794557155/winners-chapel/mbwwm18r28ra1q43cjij.jpg",
         "verse": "",
-        "buttonText": "Register here",
-        "buttonHref": "https://forms.gle/i6eWUieoin2H4hE5A",
+        "buttonText": "",
+        "buttonHref": "",
+        "videoUrl": ""
+      },
+      {
+        "id": 1794953368812,
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "image": "",
+        "videoUrl": "https://youtu.be/r8poIDEHd4M",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "",
+        "buttonHref": ""
+      },
+      {
+        "id": 2,
+        "badge": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604573/winners-chapel/dg4vncieaxo0hen7ox1s.jpg",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "Plan Your Visit",
+        "buttonHref": "/plan-your-visit",
+        "videoUrl": ""
+      },
+      {
+        "id": 1,
+        "tagline": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604538/winners-chapel/qna86pco2smvz53bliit.jpg",
+        "subtitle": "",
+        "description": "",
+        "buttonText": "",
+        "buttonHref": "",
         "videoUrl": ""
       }
     ],
-    "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794549748/winners-chapel/aoyejdtvx0je0yaitqsk.jpg"
+    "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795957106/winners-chapel/jsjudnwuxizmmzddeg2n.png"
   },
   "welcome": {
     "eyebrow": "Where God Lives...",
@@ -99,8 +125,8 @@
         "title": "Wednesday service",
         "description": "Join us every Sunday for a time of heartfelt worship, practical teaching from God's Word, prayer, and fellowship. Come expectant and experience the joy of growing in faith together.",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794509893/winners-chapel/gwz04vuotc8ibugedptz.jpg",
-        "link": "",
-        "buttonText": "Plan visit"
+        "link": "/plan-your-visit",
+        "buttonText": "Plan Your Visit"
       }
     ]
   },
@@ -122,7 +148,7 @@
         "time": "6:00 PM"
       }
     ],
-    "weekOfEmphasisLabel": "Week of Emphasis:",
+    "weekOfEmphasisLabel": "Week of Spiritual Emphasis:",
     "weekOfEmphasis": "1st Wednesday, Thursday & Friday of each month – 6:00pm",
     "buttonText": "More About Us",
     "buttonHref": "/about-us"
@@ -146,7 +172,7 @@
         "title": "Make Room for Worship, Prayer and the Word",
         "description": "There is a place for you at Winners Chapel International Milwaukee. Join our church family for worship, biblical teaching, prayer and meaningful fellowship throughout the week.",
         "details": [
-          "Sunday First Service – 9:00 AM",
+          "Sunday Service – 9:00 AM",
           "Wednesday Midweek Communion Service – 6:00 PM",
           "Come early, invite someone and worship with us."
         ],
