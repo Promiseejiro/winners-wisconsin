@@ -32,6 +32,7 @@ type HeaderNavLink = {
 type HeaderContent = {
   logo: string;
   navigation: HeaderNavLink[];
+  sidebarNavigation?: HeaderNavLink[];
   sidebarIntro: string;
   contactHeading: string;
   hours: string;
@@ -64,6 +65,26 @@ const defaultHeaderContent: HeaderContent = {
         { label: "Archives", href: "/sermons/archive" },
       ],
     },
+    { label: "Give", href: "/give" },
+    { label: "Contact", href: "/contact" },
+  ],
+  sidebarNavigation: [
+    { label: "Home", href: "/" },
+    { label: "About Us", href: "/about-us" },
+    { label: "Leadership", href: "/leadership" },
+    {
+      label: "Ministries",
+      children: [
+        { label: "Children's Ministry", href: "/ministries/children" },
+        { label: "Teens Ministry", href: "/ministries/teens" },
+        { label: "Youth Alive", href: "/ministries/youth-alive" },
+        { label: "Home Groups", href: "/ministries/home-groups" },
+        { label: "Bible Institute", href: "/ministries/wofbi" },
+      ],
+    },
+    { label: "Get Involved", href: "/get-involved" },
+    { label: "Announcement", href: "/announcement" },
+    { label: "Watch Live", href: "/live" },
     { label: "Give", href: "/give" },
     { label: "Contact", href: "/contact" },
   ],
@@ -122,6 +143,12 @@ const Header = () => {
           { label: "Special Events", children: customPageLinks },
         ]
       : withLeadership;
+
+  const sidebarLinks: HeaderNavLink[] = Array.isArray(
+    headerContent.sidebarNavigation,
+  )
+    ? headerContent.sidebarNavigation
+    : navLinks;
 
   const churchName = settings.churchName || "Church";
   const churchAddress = settings.address || "";
@@ -219,7 +246,10 @@ const Header = () => {
   // Announcement page always has a black header.
   // Homepage and other pages turn black when scrolling.
   const shouldBeWhite =
-    pathname === "/announcement" || pathname === "/leadership" || isMobile || isScrolled;
+    pathname === "/announcement" ||
+    pathname === "/leadership" ||
+    isMobile ||
+    isScrolled;
 
   return (
     <>
@@ -419,8 +449,8 @@ const Header = () => {
           </div>
 
           {/* Sidebar Navigation Links */}
-          <nav className="block lg:hidden flex-1 px-6 py-4">
-            {navLinks.map((link) => (
+          <nav className="flex-1 px-6 py-4">
+            {sidebarLinks.map((link) => (
               <div
                 key={link.label}
                 className="border-b border-white/5 last:border-0"

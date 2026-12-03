@@ -44,7 +44,9 @@
   },
   "location": {
     "title": "Our Main Location",
-    "address": "8159 W Brown Deer Road, Milwaukee, WI 53233"
+    "address": "8159 W Brown Deer Road, Milwaukee, WI 53233",
+    "mapEmbedUrl": "",
+    "mapUrl": ""
   },
   "uiText": {
     "childrenDescription": "We have a fully equipped children's ministry with passionate members ready to attend to your children while you enjoy an uninterrupted worship experience.",

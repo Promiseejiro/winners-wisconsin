@@ -348,43 +348,49 @@ export default function PlanYourVisitPage() {
 
             <motion.div
               variants={fadeInUp}
-              className="grid grid-cols-1 lg:grid-cols-2 gap-8"
+              className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch"
             >
-              <div className="rounded-lg overflow-hidden">
+              <div className="rounded-lg overflow-hidden min-h-[280px] lg:min-h-[360px]">
                 <Image
                   src="/assets/images/eveangelism.jpg"
-                  alt="Main Location"
+                  alt="Winners Chapel main location"
                   width={600}
                   height={400}
-                  className="object-cover w-full h-[350px]"
+                  className="object-cover w-full h-full min-h-[280px] lg:min-h-[360px]"
                 />
               </div>
-              <div className="rounded-lg overflow-hidden bg-[#1a1a1a] h-[350px] flex items-center justify-center">
-                <div className="text-white/60 text-center">
-                  <svg
-                    className="w-16 h-16 mx-auto mb-4 text-primary"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                    />
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                    />
-                  </svg>
-                  <p className="text-lg">{pageContent.uiText?.mapsLinkText || 'View on Google Maps'}</p>
-                  <p className="text-sm text-white/40">
-                    {pageContent.location?.address || settings.address}
-                  </p>
-                </div>
+              <div className="rounded-lg overflow-hidden bg-[#1a1a1a] min-h-[280px] lg:min-h-[360px] flex flex-col">
+                {(() => {
+                  const address = pageContent.location?.address || settings.address;
+                  const configuredEmbed = pageContent.location?.mapEmbedUrl?.trim();
+                  const embedUrl = configuredEmbed && /google\.[^/]+\/maps\/embed|maps\.google\.com\/maps\?output=embed/i.test(configuredEmbed)
+                    ? configuredEmbed
+                    : `https://www.google.com/maps?q=${encodeURIComponent(address || settings.churchName)}&output=embed`;
+                  const mapUrl = pageContent.location?.mapUrl?.trim() || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address || settings.churchName)}`;
+
+                  return (
+                    <>
+                      <div className="relative w-full flex-1 min-h-[280px]">
+                        <iframe
+                          title="Church location on Google Maps"
+                          src={embedUrl}
+                          className="absolute inset-0 h-full w-full border-0"
+                          loading="lazy"
+                          referrerPolicy="no-referrer-when-downgrade"
+                          allowFullScreen
+                        />
+                      </div>
+                      <a
+                        href={mapUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-12 items-center justify-center bg-primary px-5 py-3 text-center font-semibold text-white transition hover:opacity-90"
+                      >
+                        {pageContent.uiText?.mapsLinkText || "View on Google Maps"}
+                      </a>
+                    </>
+                  );
+                })()}
               </div>
             </motion.div>
           </motion.div>
