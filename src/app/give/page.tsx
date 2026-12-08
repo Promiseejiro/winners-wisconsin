@@ -42,7 +42,7 @@ function GivingCard({
       )}
       {buttonHref && (
         <a
-          href="/contact"
+          href="/give"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-6 inline-flex items-center justify-center gap-2 bg-primary px-6 py-3 font-semibold text-white transition hover:opacity-90"
