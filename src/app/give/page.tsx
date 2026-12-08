@@ -53,6 +53,8 @@ function GivingCard({
       {buttonHref && (
         <a
           href={buttonHref}
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-6 inline-flex items-center justify-center gap-2 bg-primary px-6 py-3 font-semibold text-white transition hover:opacity-90"
         >
           {buttonText || "Give Online"}
@@ -70,8 +72,6 @@ export default function GivePage() {
     content.tithelyUrl ||
     content.header?.buttonHref ||
     "#";
-
-  const givingSection = "#giving-section";
 
   return (
     <main className="bg-white">
@@ -91,11 +91,13 @@ export default function GivePage() {
           </p>
 
           <a
-            href={givingSection}
+            href={givingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-8 inline-flex items-center gap-3 bg-primary px-7 py-4 font-semibold text-white transition hover:opacity-90"
           >
             {content.header?.buttonText || "Give Online Now"}
-            <span aria-hidden="true">↓</span>
+            <span aria-hidden="true">↗</span>
           </a>
         </div>
       </section>
@@ -120,7 +122,7 @@ export default function GivePage() {
       {/* GIVING METHODS SECTION */}
       <section
         id="giving-section"
-        className="scroll-mt-20 bg-[#f8f8f8] py-16 sm:py-20"
+        className="bg-[#f8f8f8] py-16 sm:py-20"
       >
         <div className="container mx-auto px-5">
           <div className="mb-10 max-w-2xl">
