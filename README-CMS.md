@@ -3,7 +3,7 @@
 This frontend keeps editable static page content in `src/content/*.json` files. The Winners NestJS backend updates those files through the GitHub Contents API after an authenticated admin submits a form.
 - Public site: Next.j
 - Admin: separate Next.js 
-- API: NestJS
+- API: NestJ
 - 
 - MongoDB: dynamic records (admins, sermons, announcements
 - Cloudinary: uploaded images
