@@ -75,6 +75,19 @@
         "buttonText": "",
         "buttonHref": "",
         "videoUrl": ""
+      },
+      {
+        "id": 1797129537183,
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1797129750/winners-chapel/dyjggm8eqcbb5vb2bipj.jpg",
+        "videoUrl": "",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "Watch livestream ",
+        "buttonHref": "/live"
       }
     ],
     "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795957106/winners-chapel/jsjudnwuxizmmzddeg2n.png"
