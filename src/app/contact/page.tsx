@@ -185,18 +185,35 @@ export default function ContactPage() {
               </p>
               <div className="mt-6 space-y-3 border border-gray-200 bg-[#fafafa] p-5">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-gray-500">{content.information?.addressLabel || "Church address"}</p>
+                  <p className="text-xs font-bold uppercase tracking-wider text-gray-500">
+                    {content.information?.addressLabel || "Church address"}
+                  </p>
                   <p className="mt-1 text-sm text-[#222]">{settings.address}</p>
                 </div>
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-gray-500">{content.information?.emailLabel || "Email"}</p>
-                  <a className="mt-1 block break-all text-sm text-primary" href={`mailto:${settings.email}`}>{settings.email}</a>
+                  <p className="text-xs font-bold uppercase tracking-wider text-gray-500">
+                    {content.information?.emailLabel || "Email"}
+                  </p>
+                  <a
+                    className="mt-1 block break-all text-sm text-primary"
+                    href={`mailto:${settings.email}`}
+                  >
+                    {settings.email}
+                  </a>
                 </div>
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-gray-500">{content.information?.phoneLabel || "Telephone"}</p>
+                  <p className="text-xs font-bold uppercase tracking-wider text-gray-500">
+                    {content.information?.phoneLabel || "Telephone"}
+                  </p>
                   <div className="mt-1 flex flex-col gap-1">
                     {settings.phones.map((phone) => (
-                      <a key={phone} href={`tel:${phone.replace(/[^+\d]/g, "")}`} className="text-sm text-[#222] hover:text-primary">{phone}</a>
+                      <a
+                        key={phone}
+                        href={`tel:${phone.replace(/[^+\d]/g, "")}`}
+                        className="text-sm text-[#222] hover:text-primary"
+                      >
+                        {phone}
+                      </a>
                     ))}
                   </div>
                 </div>
@@ -210,7 +227,9 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <h3 className="font-bold text-[#111]">{content.cards?.[0]?.title || "Send us a message"}</h3>
+                  <h3 className="font-bold text-[#111]">
+                    {content.cards?.[0]?.title || "Send us a message"}
+                  </h3>
                   <p className="mt-1 text-sm leading-6 text-gray-600">
                     {content.cards?.[0]?.description}
                   </p>
@@ -238,7 +257,8 @@ export default function ContactPage() {
                 </p>
 
                 <h3 className="mt-3 text-xl font-bold">
-                  {content.welcome?.title || "We look forward to hearing from you."}
+                  {content.welcome?.title ||
+                    "We look forward to hearing from you."}
                 </h3>
 
                 <p className="mt-3 text-sm leading-7 text-white/70">
@@ -254,15 +274,16 @@ export default function ContactPage() {
           <div className="border border-gray-200 bg-white p-6 shadow-sm sm:p-9">
             <div className="mb-8">
               <p className="text-xs font-bold uppercase tracking-[2px] text-primary">
-                {content.uiText?.contactLabel || 'Contact us'}
+                {content.uiText?.contactLabel || "Contact us"}
               </p>
 
               <h2 className="mt-2 text-2xl font-bold text-[#111] sm:text-3xl">
-                {content.uiText?.formTitle || 'Send us a message'}
+                {content.uiText?.formTitle || "Send us a message"}
               </h2>
 
               <p className="mt-3 text-sm leading-6 text-gray-600">
-                {content.form?.description || "Fields marked with an asterisk (*) are required."}
+                {content.form?.description ||
+                  "Fields marked with an asterisk (*) are required."}
               </p>
             </div>
 
@@ -273,7 +294,8 @@ export default function ContactPage() {
                 className="mb-6 border border-gray-200 bg-[#f8f8f8] p-4 text-sm leading-6 text-[#222]"
               >
                 <p className="font-bold text-[#111]">
-                  {content.uiText?.successMessage || 'Message submitted successfully'}
+                  {content.uiText?.successMessage ||
+                    "Message submitted successfully"}
                 </p>
                 <p className="mt-1">{successMessage}</p>
               </div>
@@ -293,14 +315,17 @@ export default function ContactPage() {
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
                   <label htmlFor="firstName" className={labelClass}>
-                    {content.uiText?.firstNameLabel || 'First name *'}
+                    {content.uiText?.firstNameLabel || "First name *"}
                   </label>
                   <input
                     id="firstName"
                     name="firstName"
                     type="text"
                     autoComplete="given-name"
-                    placeholder={content.uiText?.firstNamePlaceholder || "Enter your first name"}
+                    placeholder={
+                      content.uiText?.firstNamePlaceholder ||
+                      "Enter your first name"
+                    }
                     value={formData.firstName}
                     onChange={handleChange}
                     maxLength={100}
@@ -312,14 +337,17 @@ export default function ContactPage() {
 
                 <div>
                   <label htmlFor="lastName" className={labelClass}>
-                    {content.uiText?.lastNameLabel || 'Last name *'}
+                    {content.uiText?.lastNameLabel || "Last name *"}
                   </label>
                   <input
                     id="lastName"
                     name="lastName"
                     type="text"
                     autoComplete="family-name"
-                    placeholder={content.uiText?.lastNamePlaceholder || "Enter your last name"}
+                    placeholder={
+                      content.uiText?.lastNamePlaceholder ||
+                      "Enter your last name"
+                    }
                     value={formData.lastName}
                     onChange={handleChange}
                     maxLength={100}
@@ -333,7 +361,7 @@ export default function ContactPage() {
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
                   <label htmlFor="email" className={labelClass}>
-                    {content.uiText?.emailLabel || 'Email address *'}
+                    {content.uiText?.emailLabel || "Email address *"}
                   </label>
                   <input
                     id="email"
@@ -352,14 +380,17 @@ export default function ContactPage() {
 
                 <div>
                   <label htmlFor="phone" className={labelClass}>
-                    {content.uiText?.phoneLabel || 'Phone number'}
+                    {content.uiText?.phoneLabel || "Phone number"}
                   </label>
                   <input
                     id="phone"
                     name="phone"
                     type="tel"
                     autoComplete="tel"
-                    placeholder={content.uiText?.phonePlaceholder || "Enter your phone number"}
+                    placeholder={
+                      content.uiText?.phonePlaceholder ||
+                      "Enter your phone number"
+                    }
                     value={formData.phone}
                     onChange={handleChange}
                     maxLength={40}
@@ -371,7 +402,7 @@ export default function ContactPage() {
 
               <div>
                 <label htmlFor="subject" className={labelClass}>
-                  {content.uiText?.subjectLabel || 'Subject *'}
+                  {content.uiText?.subjectLabel || "Subject *"}
                 </label>
                 <select
                   id="subject"
@@ -398,7 +429,7 @@ export default function ContactPage() {
 
               <div>
                 <label htmlFor="message" className={labelClass}>
-                  {content.uiText?.messageLabel || 'Your message *'}
+                  {content.uiText?.messageLabel || "Your message *"}
                 </label>
                 <textarea
                   id="message"
@@ -418,6 +449,24 @@ export default function ContactPage() {
                 </p>
               </div>
 
+              <p className="text-xs leading-6 text-gray-500">
+                Please review our{" "}
+                <a
+                  href="/terms-and-conditions"
+                  className="font-semibold text-primary underline underline-offset-2 hover:opacity-80"
+                >
+                  Terms &amp; Conditions
+                </a>{" "}
+                and{" "}
+                <a
+                  href="/privacy-policy"
+                  className="font-semibold text-primary underline underline-offset-2 hover:opacity-80"
+                >
+                  Privacy Policy
+                </a>
+                .
+              </p>
+
               <button
                 type="submit"
                 disabled={isSubmitting}
@@ -429,18 +478,19 @@ export default function ContactPage() {
                       aria-hidden="true"
                       className="h-5 w-5 animate-spin rounded-full border-2 border-white/40 border-t-white"
                     />
-                    {content.uiText?.sendingText || 'Sending your message...'}
+                    {content.uiText?.sendingText || "Sending your message..."}
                   </>
                 ) : (
                   <>
-                    {content.uiText?.sendButtonText || 'Send message'}
+                    {content.uiText?.sendButtonText || "Send message"}
                     <span aria-hidden="true">→</span>
                   </>
                 )}
               </button>
 
               <p className="text-center text-xs leading-5 text-gray-500">
-                {content.uiText?.privacyNote || 'Your information will be used to respond to your enquiry.'}
+                {content.uiText?.privacyNote ||
+                  "Your information will be used to respond to your enquiry."}
               </p>
             </form>
           </div>
@@ -455,7 +505,8 @@ export default function ContactPage() {
               {content.hero?.eyebrow || settings.churchName}
             </p>
             <h2 className="mt-2 text-2xl font-bold text-[#111]">
-              {content.uiText?.closingHeading || "We look forward to connecting with you."}
+              {content.uiText?.closingHeading ||
+                "We look forward to connecting with you."}
             </h2>
           </div>
 

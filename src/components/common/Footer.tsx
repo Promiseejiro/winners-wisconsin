@@ -294,6 +294,18 @@ export default function Footer() {
                 {link.label}
               </Link>
             ))}
+            <Link
+              href="/terms-and-conditions"
+              className="text-white text-sm transition duration-200 hover:text-primary"
+            >
+              Terms &amp; Conditions
+            </Link>
+            <Link
+              href="/privacy-policy"
+              className="text-white text-sm transition duration-200 hover:text-primary"
+            >
+              Privacy Policy
+            </Link>
           </div>
         </div>
       </div>

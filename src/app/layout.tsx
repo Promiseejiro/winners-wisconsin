@@ -7,8 +7,9 @@ import Footer from "@/components/common/Footer";
 import { ChurchSettingsProvider } from "@/providers/church-settings-provider";
 
 export const metadata: Metadata = {
-  title: "Winners Chapel · Video Hero",
-  description: "Winners Chapel International - Building Lives Through Faith",
+  title: "Winners Chapel International Wisconsin | Milwaukee WI",
+  description:
+    "Located at 8159 W Brown Deer Road, Milwaukee, 53223 Religious organization. Time: 9:00 AM – 11:00 AM (CST) 📍 Venue: 8159 W Brown Deer Road, Milwaukee, WI 53223.",
 };
 
 const fontVariables: CSSProperties = {
