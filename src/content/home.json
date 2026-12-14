@@ -2,6 +2,19 @@
   "hero": {
     "slides": [
       {
+        "id": 1797129537183,
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1797129750/winners-chapel/dyjggm8eqcbb5vb2bipj.jpg",
+        "videoUrl": "",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "Watch livestream ",
+        "buttonHref": "/live"
+      },
+      {
         "id": 1795954602558,
         "tagline": "Worship with us",
         "badge": "",
@@ -15,11 +28,24 @@
         "buttonHref": "/live"
       },
       {
+        "id": 1794556936462,
+        "tagline": "",
+        "badge": "",
+        "title": "'",
+        "subtitle": "'",
+        "description": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794557155/winners-chapel/mbwwm18r28ra1q43cjij.jpg",
+        "verse": "",
+        "buttonText": "Watch Shiloh 2026 Live",
+        "buttonHref": "https://www.youtube.com/@lfcww/live",
+        "videoUrl": ""
+      },
+      {
         "id": 1794953371724,
         "tagline": "",
         "badge": "",
         "title": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794953548/winners-chapel/rt048kn7rpgnygmlawjv.jpg",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1796866891/winners-chapel/bjzcqelqijhdxu31sbym.jpg",
         "videoUrl": "",
         "subtitle": "",
         "verse": "",
@@ -28,20 +54,7 @@
         "buttonHref": ""
       },
       {
-        "id": 1794556936462,
-        "tagline": "",
-        "badge": "",
-        "title": "",
-        "subtitle": "",
-        "description": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1794557155/winners-chapel/mbwwm18r28ra1q43cjij.jpg",
-        "verse": "",
-        "buttonText": "",
-        "buttonHref": "",
-        "videoUrl": ""
-      },
-      {
-        "id": 1794953368812,
+        "id": 1796939200470,
         "tagline": "",
         "badge": "",
         "title": "",
@@ -56,9 +69,9 @@
       {
         "id": 2,
         "badge": "",
-        "title": "",
+        "title": "'",
         "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604573/winners-chapel/dg4vncieaxo0hen7ox1s.jpg",
-        "subtitle": "",
+        "subtitle": "'",
         "verse": "",
         "description": "",
         "buttonText": "Plan Your Visit",
