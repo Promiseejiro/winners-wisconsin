@@ -6,10 +6,66 @@ import Header from "@/components/common/Header";
 import Footer from "@/components/common/Footer";
 import { ChurchSettingsProvider } from "@/providers/church-settings-provider";
 
+const siteUrl = "https://www.winnerschapelwi.org";
+
 export const metadata: Metadata = {
-  title: "Winners Chapel International Wisconsin | Milwaukee WI",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Winners Chapel International Wisconsin | Official Church Website",
+    template: "%s | Winners Chapel International Wisconsin",
+  },
   description:
-    "Located at 8159 W Brown Deer Road, Milwaukee, 53223 Religious organization. Time: 9:00 AM – 11:00 AM (CST) 📍 Venue: 8159 W Brown Deer Road, Milwaukee, WI 53223.",
+    "Welcome to Winners Chapel International Wisconsin in Milwaukee. Join us for Sunday worship, prayer and fellowship. Explore our ministries, church events, sermons and plan your visit.",
+  applicationName: "Winners Chapel International Wisconsin",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: siteUrl,
+    siteName: "Winners Chapel International Wisconsin",
+    title: "Winners Chapel International Wisconsin | Official Church Website",
+    description:
+      "Join Winners Chapel International Wisconsin in Milwaukee for worship, prayer and fellowship. Discover our service information, ministries, events and sermons.",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Winners Chapel International Wisconsin | Official Church Website",
+    description:
+      "Join us in Milwaukee for worship, prayer and fellowship. Explore service information, ministries, church events and sermons.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+};
+
+const churchStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "Church",
+  name: "Winners Chapel International Wisconsin",
+  url: siteUrl,
+  description:
+    "Winners Chapel International Wisconsin is a Christian church in Milwaukee, Wisconsin. Join us for Sunday worship, prayer and fellowship.",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "8159 W Brown Deer Rd",
+    addressLocality: "Milwaukee",
+    addressRegion: "WI",
+    postalCode: "53223",
+    addressCountry: "US",
+  },
+  telephone: "+1-414-368-7753",
+  email: "winnerschapelwisconsin@gmail.com",
+  sameAs: ["https://www.winnerschapelwi.org"],
 };
 
 const fontVariables: CSSProperties = {
@@ -25,6 +81,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body style={fontVariables} className="antialiased bg-transparent">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(churchStructuredData),
+          }}
+        />
         <ChurchSettingsProvider>
           <Header />
           <main className="max-w-screen overflow-hidden">{children}</main>
