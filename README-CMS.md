@@ -4,7 +4,6 @@ This frontend keeps editable static page content in `src/content/*.json` files. 
 - Public site: Next.j
 - Admin: separate Next.js 
 - API: NestJ
-- 
 - MongoDB: dynamic records (admins, sermons, announcements
 - Cloudinary: uploaded images
 - GitHub: source of truth for static page JSON.
