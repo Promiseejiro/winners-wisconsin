@@ -28,6 +28,19 @@
         "buttonHref": "/live"
       },
       {
+        "id": 1797645965318,
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1797646028/winners-chapel/arajspynyh00sadqg5cn.jpg",
+        "videoUrl": "",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "Sign up",
+        "buttonHref": "https://forms.gle/UMw22q4fE5Y9pk5E9"
+      },
+      {
         "id": 1794556936462,
         "tagline": "",
         "badge": "",
@@ -77,19 +90,6 @@
         "buttonText": "Plan Your Visit",
         "buttonHref": "/plan-your-visit",
         "videoUrl": ""
-      },
-      {
-        "id": 1797645965318,
-        "tagline": "",
-        "badge": "",
-        "title": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1797646028/winners-chapel/arajspynyh00sadqg5cn.jpg",
-        "videoUrl": "",
-        "subtitle": "",
-        "verse": "",
-        "description": "",
-        "buttonText": "Sign up",
-        "buttonHref": "https://forms.gle/UMw22q4fE5Y9pk5E9"
       },
       {
         "id": 1,
