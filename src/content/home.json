@@ -80,16 +80,17 @@
         "buttonHref": ""
       },
       {
-        "id": 2,
+        "id": 1798833985367,
+        "tagline": "",
         "badge": "",
         "title": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604573/winners-chapel/dg4vncieaxo0hen7ox1s.jpg",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1798834130/winners-chapel/b9dr60kunmxzjtikbbdw.jpg",
+        "videoUrl": "",
         "subtitle": "",
         "verse": "",
         "description": "",
-        "buttonText": "Plan Your Visit",
-        "buttonHref": "/plan-your-visit",
-        "videoUrl": ""
+        "buttonText": "",
+        "buttonHref": ""
       },
       {
         "id": 1,
