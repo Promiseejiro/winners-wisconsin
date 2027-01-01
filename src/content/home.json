@@ -2,6 +2,19 @@
   "hero": {
     "slides": [
       {
+        "id": 1798833985367,
+        "tagline": "",
+        "badge": "",
+        "title": "",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1798834130/winners-chapel/b9dr60kunmxzjtikbbdw.jpg",
+        "videoUrl": "",
+        "subtitle": "",
+        "verse": "",
+        "description": "",
+        "buttonText": "",
+        "buttonHref": ""
+      },
+      {
         "id": 1797129537183,
         "tagline": "",
         "badge": "",
@@ -80,11 +93,11 @@
         "buttonHref": ""
       },
       {
-        "id": 1798833985367,
+        "id": 1798834325894,
         "tagline": "",
         "badge": "",
         "title": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1798834130/winners-chapel/b9dr60kunmxzjtikbbdw.jpg",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1798834350/winners-chapel/ain6r0foo9a8s9yhs5wn.jpg",
         "videoUrl": "",
         "subtitle": "",
         "verse": "",
@@ -93,15 +106,17 @@
         "buttonHref": ""
       },
       {
-        "id": 1,
+        "id": 1798834326738,
         "tagline": "",
+        "badge": "",
         "title": "",
-        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1793604538/winners-chapel/qna86pco2smvz53bliit.jpg",
+        "image": "https://res.cloudinary.com/dxqg5hify/image/upload/v1798834365/winners-chapel/ljvx0yplqedhlhd87lhn.png",
+        "videoUrl": "",
         "subtitle": "",
+        "verse": "",
         "description": "",
         "buttonText": "",
-        "buttonHref": "",
-        "videoUrl": ""
+        "buttonHref": ""
       }
     ],
     "backgroundImage": "https://res.cloudinary.com/dxqg5hify/image/upload/v1795957106/winners-chapel/jsjudnwuxizmmzddeg2n.png"
